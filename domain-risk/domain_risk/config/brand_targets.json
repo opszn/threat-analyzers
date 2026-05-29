@@ -1,0 +1,798 @@
+{
+  "brands": [
+    {
+      "name": "google",
+      "aliases": [
+        "google",
+        "gmail",
+        "youtube"
+      ],
+      "domains": [
+        "google.com",
+        "gmail.com",
+        "youtube.com",
+        "googleplex.com"
+      ],
+      "weight": 1.0
+    },
+    {
+      "name": "paypal",
+      "aliases": [
+        "paypal",
+        "venmo"
+      ],
+      "domains": [
+        "paypal.com",
+        "paypal.me",
+        "venmo.com"
+      ],
+      "weight": 1.0
+    },
+    {
+      "name": "apple",
+      "aliases": [
+        "apple",
+        "icloud",
+        "iphone"
+      ],
+      "domains": [
+        "apple.com",
+        "icloud.com",
+        "apple.co"
+      ],
+      "weight": 1.0
+    },
+    {
+      "name": "facebook",
+      "aliases": [
+        "facebook",
+        "meta",
+        "instagram",
+        "whatsapp"
+      ],
+      "domains": [
+        "facebook.com",
+        "meta.com",
+        "instagram.com",
+        "whatsapp.com"
+      ],
+      "weight": 1.0
+    },
+    {
+      "name": "microsoft",
+      "aliases": [
+        "microsoft",
+        "msft",
+        "windows"
+      ],
+      "domains": [
+        "microsoft.com",
+        "live.com",
+        "windows.com",
+        "office.com"
+      ],
+      "weight": 1.0
+    },
+    {
+      "name": "amazon",
+      "aliases": [
+        "amazon",
+        "prime"
+      ],
+      "domains": [
+        "amazon.com",
+        "amazon.co.uk",
+        "amazon.co.jp"
+      ],
+      "weight": 1.0
+    },
+    {
+      "name": "github",
+      "aliases": [
+        "github",
+        "gh"
+      ],
+      "domains": [
+        "github.com",
+        "githubusercontent.com",
+        "github.io"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "gitlab",
+      "aliases": [
+        "gitlab"
+      ],
+      "domains": [
+        "gitlab.com",
+        "gitlab.io"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "npm",
+      "aliases": [
+        "npm",
+        "node"
+      ],
+      "domains": [
+        "npmjs.com",
+        "npmcdn.com",
+        "registry.npmjs.org"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "docker",
+      "aliases": [
+        "docker",
+        "containerd"
+      ],
+      "domains": [
+        "docker.com",
+        "docker.io",
+        "dockerhub.com",
+        "registry-1.docker.io"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "cursor",
+      "aliases": [
+        "cursor"
+      ],
+      "domains": [
+        "cursor.sh",
+        "cursor.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "claude",
+      "aliases": [
+        "claude",
+        "anthropic"
+      ],
+      "domains": [
+        "anthropic.com",
+        "claude.ai",
+        "api.anthropic.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "openai",
+      "aliases": [
+        "openai",
+        "gpt",
+        "chatgpt"
+      ],
+      "domains": [
+        "openai.com",
+        "api.openai.com",
+        "chatgpt.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "jetbrains",
+      "aliases": [
+        "jetbrains",
+        "idea",
+        "pycharm",
+        "goland",
+        "webstorm",
+        "datagrip"
+      ],
+      "domains": [
+        "jetbrains.com",
+        "jetbrains.net"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "vscode",
+      "aliases": [
+        "vscode",
+        "vscodium"
+      ],
+      "domains": [
+        "vscode.dev",
+        "vscode-cdn.net",
+        "visualstudio.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "chrome",
+      "aliases": [
+        "chrome",
+        "chromium"
+      ],
+      "domains": [
+        "google.com",
+        "googleusercontent.com",
+        "chrome.com",
+        "gstatic.com",
+        "doubleclick.net"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "firefox",
+      "aliases": [
+        "firefox",
+        "mozilla"
+      ],
+      "domains": [
+        "mozilla.org",
+        "firefox.com",
+        "moz.net"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "safari",
+      "aliases": [
+        "safari",
+        "webkit"
+      ],
+      "domains": [
+        "apple.com",
+        "icloud.com",
+        "mzstatic.com",
+        "apple-cloudkit.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "edge",
+      "aliases": [
+        "edge",
+        "microsoft"
+      ],
+      "domains": [
+        "microsoft.com",
+        "microsoftonline.com",
+        "bing.com",
+        "windows.com",
+        "office.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "teams",
+      "aliases": [
+        "teams",
+        "microsoftteams"
+      ],
+      "domains": [
+        "teams.microsoft.com",
+        "teams.live.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "outlook",
+      "aliases": [
+        "outlook",
+        "officeoutlook"
+      ],
+      "domains": [
+        "outlook.com",
+        "outlook.live.com",
+        "office.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "slack",
+      "aliases": [
+        "slack"
+      ],
+      "domains": [
+        "slack.com",
+        "slackb.com",
+        "slack-edge.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "zoom",
+      "aliases": [
+        "zoom"
+      ],
+      "domains": [
+        "zoom.us",
+        "zoom.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "aws",
+      "aliases": [
+        "aws",
+        "amazon"
+      ],
+      "domains": [
+        "aws.amazon.com",
+        "amazonaws.com",
+        "s3.amazonaws.com",
+        "cloudfront.net"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "azure",
+      "aliases": [
+        "azure",
+        "microsoftonline"
+      ],
+      "domains": [
+        "azure.com",
+        "azureedge.net",
+        "windows.net",
+        "azurewebsites.net"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "gcp",
+      "aliases": [
+        "gcp",
+        "googlecloud"
+      ],
+      "domains": [
+        "googleusercontent.com",
+        "googleapis.com",
+        "gcpcloud.storage.googleapis.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "cloudflare",
+      "aliases": [
+        "cloudflare"
+      ],
+      "domains": [
+        "cloudflare.com",
+        "cloudflare.net",
+        "cf-assets.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "akamai",
+      "aliases": [
+        "akamai"
+      ],
+      "domains": [
+        "akamai.com",
+        "akamai.net",
+        "akamaized.net"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "tabby",
+      "aliases": [
+        "tabby"
+      ],
+      "domains": [
+        "tabbyml.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "composio",
+      "aliases": [
+        "composio"
+      ],
+      "domains": [
+        "composio.dev",
+        "composio.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "inceptionlabs",
+      "aliases": [
+        "inception",
+        "inceptionlabs"
+      ],
+      "domains": [
+        "inceptionlabs.ai",
+        "api.inceptionlabs.ai"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "vercel",
+      "aliases": [
+        "vercel",
+        "nextjs"
+      ],
+      "domains": [
+        "vercel.com",
+        "vercel.app",
+        "now.sh"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "netlify",
+      "aliases": [
+        "netlify"
+      ],
+      "domains": [
+        "netlify.com",
+        "netlify.app"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "supabase",
+      "aliases": [
+        "supabase"
+      ],
+      "domains": [
+        "supabase.com",
+        "supabase.co",
+        "supabase.io"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "railway",
+      "aliases": [
+        "railway"
+      ],
+      "domains": [
+        "railway.app",
+        "railway.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "render",
+      "aliases": [
+        "render"
+      ],
+      "domains": [
+        "render.com",
+        "onrender.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "figma",
+      "aliases": [
+        "figma"
+      ],
+      "domains": [
+        "figma.com",
+        "figmausercontent.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "canva",
+      "aliases": [
+        "canva"
+      ],
+      "domains": [
+        "canva.com",
+        "canva.cn"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "notion",
+      "aliases": [
+        "notion",
+        "notion.so"
+      ],
+      "domains": [
+        "notion.so",
+        "notion.site"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "linear",
+      "aliases": [
+        "linear"
+      ],
+      "domains": [
+        "linear.app",
+        "linear.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "perplexity",
+      "aliases": [
+        "perplexity"
+      ],
+      "domains": [
+        "perplexity.ai",
+        "pplx.ai"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "huggingface",
+      "aliases": [
+        "huggingface",
+        "hf",
+        "huggingface.co"
+      ],
+      "domains": [
+        "huggingface.co",
+        "hf.co",
+        "huggingface.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "midjourney",
+      "aliases": [
+        "midjourney",
+        "mj"
+      ],
+      "domains": [
+        "midjourney.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "stability",
+      "aliases": [
+        "stability",
+        "stablediffusion",
+        "sd"
+      ],
+      "domains": [
+        "stability.ai",
+        "stabilityai.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "replicate",
+      "aliases": [
+        "replicate"
+      ],
+      "domains": [
+        "replicate.com",
+        "replicate.delivery"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "runway",
+      "aliases": [
+        "runway",
+        "runwayml"
+      ],
+      "domains": [
+        "runwayml.com",
+        "runway.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "elevenlabs",
+      "aliases": [
+        "elevenlabs",
+        "eleven"
+      ],
+      "domains": [
+        "elevenlabs.io",
+        "api.elevenlabs.io"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "obsidian",
+      "aliases": [
+        "obsidian"
+      ],
+      "domains": [
+        "obsidian.md",
+        "obsidian.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "postman",
+      "aliases": [
+        "postman"
+      ],
+      "domains": [
+        "postman.com",
+        "postman.co",
+        "getpostman.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "insomnia",
+      "aliases": [
+        "insomnia",
+        "insomnia.rest"
+      ],
+      "domains": [
+        "insomnia.rest"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "grafana",
+      "aliases": [
+        "grafana"
+      ],
+      "domains": [
+        "grafana.com",
+        "grafana.net"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "datadog",
+      "aliases": [
+        "datadog"
+      ],
+      "domains": [
+        "datadoghq.com",
+        "ddog-glob.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "ngrok",
+      "aliases": [
+        "ngrok"
+      ],
+      "domains": [
+        "ngrok.io",
+        "ngrok-free.app",
+        "ngrok.app"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "gitkraken",
+      "aliases": [
+        "gitkraken",
+        "gk"
+      ],
+      "domains": [
+        "gitkraken.com",
+        "gk.dev"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "sourcetree",
+      "aliases": [
+        "sourcetree"
+      ],
+      "domains": [
+        "sourcetreeapp.com",
+        "atlassian.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "manus",
+      "aliases": [
+        "manus",
+        "Manus"
+      ],
+      "domains": [
+        "manus.im",
+        "manus.ai",
+        "conversionsapigateway.com"
+      ],
+      "weight": 0.8
+    },
+    {
+      "name": "bluestacks",
+      "aliases": [
+        "bluestacks",
+        "BlueStacks"
+      ],
+      "domains": [
+        "bluestacks.com",
+        "smartytouch.co",
+        "webelapp.com"
+      ],
+      "weight": 0.6
+    }
+  ],
+  "homoglyphs": {
+    "a": [
+      "а",
+      "ạ",
+      "ą",
+      "à",
+      "á",
+      "â",
+      "ã",
+      "ä",
+      "å"
+    ],
+    "e": [
+      "е",
+      "ė",
+      "ę",
+      "è",
+      "é",
+      "ê",
+      "ë",
+      "3"
+    ],
+    "i": [
+      "і",
+      "ı",
+      "ì",
+      "í",
+      "î",
+      "ï",
+      "1",
+      "l"
+    ],
+    "o": [
+      "о",
+      "ö",
+      "ò",
+      "ó",
+      "ô",
+      "õ",
+      "0"
+    ],
+    "l": [
+      "1",
+      "I",
+      "ℓ",
+      "ⅼ"
+    ],
+    "p": [
+      "р",
+      "ρ"
+    ],
+    "y": [
+      "у",
+      "ý",
+      "ÿ"
+    ],
+    "c": [
+      "с",
+      "ç"
+    ],
+    "n": [
+      "ñ",
+      "ń"
+    ],
+    "s": [
+      "ѕ",
+      "5",
+      "$"
+    ],
+    "t": [
+      "7",
+      "†"
+    ],
+    "b": [
+      "ь",
+      "6"
+    ],
+    "g": [
+      "ɡ",
+      "ǵ",
+      "9"
+    ]
+  }
+}

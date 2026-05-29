@@ -1,0 +1,49 @@
+{
+  "_description": "process-risk 统一阈值配置 — 所有评分权重和判定阈值的唯一来源",
+  "_version": "2.0",
+
+  "scoring": {
+    "base_score": 0,
+    "levels": {
+      "unknown": 0,
+      "low": 0,
+      "suspicious": 30,
+      "high": 70
+    }
+  },
+
+  "hash_format": {
+    "deltas": {
+      "invalid_hash": 40
+    }
+  },
+
+  "virustotal": {
+    "detection_thresholds": {
+      "high": 0.5,
+      "medium": 0.2,
+      "low": 0.05
+    },
+    "deltas": {
+      "high_detection": 20,
+      "medium_detection": 10,
+      "low_detection": 5,
+      "clean": -10,
+      "bad_reputation": 10,
+      "good_reputation": -10,
+      "known_malware": 15,
+      "malicious_tags": 10
+    },
+    "timeout_seconds": 15
+  },
+
+  "malware_bazaar": {
+    "deltas": {
+      "known_malware": 30,
+      "signature": 10,
+      "malicious_tags": 5,
+      "delivery_method": 5,
+      "not_found": -5
+    }
+  }
+}

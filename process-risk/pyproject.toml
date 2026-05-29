@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=64.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "process-risk"
+version = "0.2.0"
+description = "进程/文件哈希风险分析引擎 — TI 情报驱动、结构化评分、管道友好"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "sec-speed"},
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+]
+dependencies = [
+    "requests>=2.28.0",
+]
+
+[project.scripts]
+process-risk = "process_risk.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/sec-speed/threat-analyzers"
+Repository = "https://github.com/sec-speed/threat-analyzers"
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[tool.setuptools.package-data]
+process_risk = ["config/*.json"]

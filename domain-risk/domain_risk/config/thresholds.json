@@ -1,0 +1,153 @@
+{
+  "_description": "domain-risk 统一阈值配置 — 所有评分权重和判定阈值的唯一来源",
+  "_version": "1.0",
+
+  "scoring": {
+    "base_score": 0,
+    "levels": {
+      "unknown": 0,
+      "low": 0,
+      "suspicious": 30,
+      "high": 70
+    }
+  },
+
+  "format_validator": {
+    "deltas": {
+      "invalid_format": 40
+    }
+  },
+
+  "trusted_domain": {
+    "deltas": {
+      "company_a": -40,
+      "company_b": -35,
+      "well_known": -20,
+      "cdn_cloud": -15,
+      "dev_platform": -25,
+      "ai_platform": -20,
+      "suspicious_tld": 15,
+      "freenom_tld": 25
+    }
+  },
+
+  "brand_detector": {
+    "thresholds": {
+      "high_similarity": 0.85,
+      "medium_similarity": 0.7,
+      "punycode_similarity": 0.5,
+      "punycode_boost_threshold": 0.6,
+      "brand_substring_min_len": 4,
+      "min_brand_name_len": 4
+    },
+    "deltas": {
+      "punycode_idn_match": 25,
+      "homoglyph_match": 25,
+      "high_similarity": 20,
+      "brand_substring": 10
+    }
+  },
+
+  "dga_detector": {
+    "thresholds": {
+      "entropy_high": 3.5,
+      "entropy_medium": 3.0,
+      "consonant_ratio_high": 0.7,
+      "digit_ratio_high": 0.3,
+      "digit_ratio_min_len": 8,
+      "bigram_low_threshold": 0.15,
+      "composite_likely": 60,
+      "composite_possible": 35
+    },
+    "composite_weights": {
+      "entropy_high": 40,
+      "entropy_medium": 20,
+      "consonant_high": 20,
+      "digit_high": 20,
+      "bigram_low": 20
+    },
+    "deltas": {
+      "likely_dga": 20,
+      "possible_dga": 10
+    }
+  },
+
+  "whois_analyzer": {
+    "thresholds": {
+      "recent_days": 90,
+      "new_days": 300,
+      "short_reg_days": 366,
+      "established_years": 5
+    },
+    "deltas": {
+      "recently_registered": 20,
+      "newly_registered": 10,
+      "short_registration": 10,
+      "expired_domain": 15,
+      "privacy_protected": 5,
+      "established_domain": -10,
+      "no_whois_record": 10
+    }
+  },
+
+  "dns_analyzer": {
+    "thresholds": {
+      "fast_flux_min_ips": 5,
+      "fast_flux_max_ttl": 300,
+      "low_ttl_threshold": 60
+    },
+    "parking_ips": [
+      "0.0.0.0", "127.0.0.1", "192.0.2.1",
+      "198.51.100.1", "203.0.113.1"
+    ],
+    "parking_ns": [
+      "ns1.sedoparking.com", "ns2.sedoparking.com",
+      "ns1.parkingcrew.net", "ns2.parkingcrew.net",
+      "ns1.bodis.com", "ns2.bodis.com"
+    ],
+    "deltas": {
+      "fast_flux": 15,
+      "parking_detected": 10,
+      "no_dns_records": 5,
+      "low_ttl": 3,
+      "has_mx": -3,
+      "has_email_auth": -3
+    }
+  },
+
+  "cert_analyzer": {
+    "trusted_cas": [
+      "DigiCert", "Let's Encrypt", "GlobalSign", "Sectigo", "GeoTrust",
+      "Thawte", "Symantec", "Entrust", "Comodo", "GoDaddy",
+      "Amazon", "Google Trust Services", "Microsoft", "Apple",
+      "Baltimore CyberTrust"
+    ],
+    "timeout_seconds": 5,
+    "deltas": {
+      "self_signed": 10,
+      "expired_cert": 10,
+      "san_mismatch": 5,
+      "trusted_ca": -5,
+      "no_cert": 5
+    }
+  },
+
+  "vt_domain": {
+    "timeout_seconds": 15,
+    "detection_thresholds": {
+      "high": 0.5,
+      "medium": 0.2,
+      "low": 0.05
+    },
+    "deltas": {
+      "high_detection": 20,
+      "medium_detection": 10,
+      "low_detection": 5,
+      "clean": -10,
+      "bad_reputation": 10,
+      "good_reputation": -10,
+      "malicious_category": 15,
+      "malicious_tags": 10
+    }
+  }
+}
